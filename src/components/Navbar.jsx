@@ -2,12 +2,13 @@ export default function Navbar() {
   return (
     <nav
       style={{
-        padding: "18px 60px",
+        padding: "18px 20px", // 🔥 reduced from 60px to 20px
         backdropFilter: "blur(12px)",
         background: "rgba(15, 23, 42, 0.8)",
         display: "flex",
         justifyContent: "space-between",
         alignItems: "center",
+        flexWrap: "wrap", // 🔥 important for mobile
         position: "sticky",
         top: "0",
         zIndex: "1000",
@@ -18,7 +19,7 @@ export default function Navbar() {
       <h2
         style={{
           margin: 0,
-          fontSize: "22px",
+          fontSize: "18px",
           fontWeight: "600",
           background: "linear-gradient(to right, #38bdf8, #a78bfa)",
           WebkitBackgroundClip: "text",
@@ -29,7 +30,14 @@ export default function Navbar() {
       </h2>
 
       {/* Navigation Links */}
-      <div style={{ display: "flex", gap: "35px" }}>
+      <div
+        style={{
+          display: "flex",
+          gap: "18px", // 🔥 reduced gap
+          flexWrap: "wrap", // 🔥 prevents overflow
+          marginTop: "10px"
+        }}
+      >
         <NavLink href="#about" text="About" />
         <NavLink href="#education" text="Education" />
         <NavLink href="#skills" text="Skills" />
@@ -48,7 +56,7 @@ function NavLink({ href, text }) {
         textDecoration: "none",
         color: "#cbd5e1",
         fontWeight: "500",
-        position: "relative",
+        fontSize: "14px", // 🔥 slightly smaller for mobile
         transition: "0.3s"
       }}
       onMouseEnter={(e) => {

@@ -12,12 +12,14 @@ function App() {
       style={{
         fontFamily: "Inter, sans-serif",
         backgroundColor: "#0f172a",
-        scrollBehavior: "smooth"
+        scrollBehavior: "smooth",
+        width: "100%",
+        overflowX: "hidden"
       }}
     >
       <Navbar />
 
-      <main>
+      <main style={{ width: "100%" }}>
         <Hero />
         <SectionWrapper id="about"><About /></SectionWrapper>
         <SectionWrapper id="education"><Education /></SectionWrapper>
@@ -33,14 +35,16 @@ function App() {
 
 function SectionWrapper({ children, id }) {
   return (
-    <section
+    <div
       id={id}
       style={{
-        padding: "100px 0"
+        padding: "100px 20px",
+        width: "100%",
+        boxSizing: "border-box"
       }}
     >
       {children}
-    </section>
+    </div>
   );
 }
 
@@ -49,10 +53,11 @@ function Footer() {
     <footer
       style={{
         textAlign: "center",
-        padding: "30px",
+        padding: "30px 20px",
         background: "#111827",
         color: "#94a3b8",
-        fontSize: "14px"
+        fontSize: "14px",
+        width: "100%"
       }}
     >
       © {new Date().getFullYear()} Tarun Duggempudi. All rights reserved.

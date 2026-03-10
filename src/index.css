@@ -1,32 +1,30 @@
-/* Import Modern Font */
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 
-/* Reset + Global Fix */
 * {
   box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
 html {
   scroll-behavior: smooth;
+  width: 100%;
 }
 
 body {
-  margin: 0;
-  padding: 0;
+  width: 100%;
   font-family: 'Inter', sans-serif;
   background: linear-gradient(135deg, #0f172a, #1e293b);
   color: #e2e8f0;
   line-height: 1.6;
-  overflow-x: hidden; /* Prevent horizontal scroll */
+  overflow-x: hidden;
 }
 
-/* Section Styling */
 section {
-  padding: 100px 20px;
   width: 100%;
+  padding: 100px 20px;
 }
 
-/* Headings */
 h1 {
   font-size: 56px;
   margin-bottom: 10px;
@@ -42,13 +40,11 @@ h3 {
   margin-bottom: 10px;
 }
 
-/* Paragraph */
 p {
   font-size: 18px;
   color: #cbd5e1;
 }
 
-/* Buttons */
 button {
   padding: 12px 28px;
   margin: 10px;
@@ -67,13 +63,15 @@ button:hover {
   box-shadow: 0 10px 25px rgba(56,189,248,0.4);
 }
 
-/* Links */
 a {
   text-decoration: none;
   color: inherit;
 }
 
-/* Scrollbar Styling */
+img, div {
+  max-width: 100%;
+}
+
 ::-webkit-scrollbar {
   width: 8px;
 }
@@ -86,10 +84,6 @@ a {
   background: #38bdf8;
   border-radius: 10px;
 }
-
-/* ============================= */
-/* 📱 MOBILE RESPONSIVE SECTION */
-/* ============================= */
 
 @media (max-width: 1024px) {
   section {
