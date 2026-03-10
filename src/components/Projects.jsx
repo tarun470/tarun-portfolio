@@ -3,7 +3,7 @@ export default function Projects() {
     <section
       id="projects"
       style={{
-        padding: "100px 20px",
+        padding: "80px 16px",
         background: "#0f172a",
         color: "white",
         textAlign: "center"
@@ -11,8 +11,8 @@ export default function Projects() {
     >
       <h2
         style={{
-          fontSize: "42px",
-          marginBottom: "70px",
+          fontSize: "clamp(26px, 5vw, 42px)", // auto responsive
+          marginBottom: "50px",
           background: "linear-gradient(to right, #38bdf8, #a78bfa)",
           WebkitBackgroundClip: "text",
           WebkitTextFillColor: "transparent"
@@ -24,8 +24,8 @@ export default function Projects() {
       <div
         style={{
           display: "grid",
-          gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))",
-          gap: "35px",
+          gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))",
+          gap: "24px",
           maxWidth: "1200px",
           margin: "auto"
         }}
@@ -58,15 +58,15 @@ function ProjectCard({ title, description, tech }) {
       style={{
         background: "rgba(255,255,255,0.05)",
         backdropFilter: "blur(12px)",
-        padding: "35px",
-        borderRadius: "22px",
+        padding: "24px",
+        borderRadius: "20px",
         textAlign: "left",
         transition: "all 0.3s ease",
-        boxShadow: "0 12px 30px rgba(0,0,0,0.3)",
+        boxShadow: "0 10px 25px rgba(0,0,0,0.3)",
         border: "1px solid rgba(255,255,255,0.05)"
       }}
       onMouseEnter={(e) =>
-        (e.currentTarget.style.transform = "translateY(-8px)")
+        (e.currentTarget.style.transform = "translateY(-6px)")
       }
       onMouseLeave={(e) =>
         (e.currentTarget.style.transform = "translateY(0)")
@@ -75,8 +75,8 @@ function ProjectCard({ title, description, tech }) {
       <h3
         style={{
           color: "#38bdf8",
-          marginBottom: "15px",
-          fontSize: "20px",
+          marginBottom: "12px",
+          fontSize: "clamp(18px, 4vw, 20px)",
           fontWeight: "600"
         }}
       >
@@ -86,9 +86,9 @@ function ProjectCard({ title, description, tech }) {
       <p
         style={{
           color: "#cbd5e1",
-          marginBottom: "22px",
-          lineHeight: "1.7",
-          fontSize: "16px"
+          marginBottom: "18px",
+          lineHeight: "1.6",
+          fontSize: "clamp(14px, 3.5vw, 16px)"
         }}
       >
         {description}
@@ -100,11 +100,11 @@ function ProjectCard({ title, description, tech }) {
             key={index}
             style={{
               display: "inline-block",
-              padding: "7px 14px",
-              marginRight: "10px",
-              marginBottom: "10px",
+              padding: "6px 12px",
+              marginRight: "8px",
+              marginBottom: "8px",
               borderRadius: "20px",
-              fontSize: "13px",
+              fontSize: "12px",
               background: "#1e293b",
               color: "#38bdf8",
               fontWeight: "500"
